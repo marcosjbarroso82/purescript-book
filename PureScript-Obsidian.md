@@ -1,0 +1,1 @@
+/home/m/Documents/Obsidian/obsidian-git/data/Tech/PureScript.md
